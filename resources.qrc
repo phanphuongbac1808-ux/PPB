@@ -1,0 +1,32 @@
+<RCC>
+  <qresource prefix="/home">
+    <file>images/ac_off.svg</file>
+    <file>images/ac_on.svg</file>
+    <file>images/fan_off.svg</file>
+    <file>images/fan_on.svg</file>
+    <file>images/fan_preview.svg</file>
+    <file>images/history_dark.svg</file>
+    <file>images/history_light.svg</file>
+    <file>images/history_neutral.svg</file>
+    <file>images/history_white.svg</file>
+    <file>images/light_off.svg</file>
+    <file>images/light_on.svg</file>
+    <file>images/logo.svg</file>
+    <file>images/moon_dark.svg</file>
+    <file>images/moon_light.svg</file>
+    <file>images/moon_neutral.svg</file>
+    <file>images/moon_white.svg</file>
+    <file>images/power_dark.svg</file>
+    <file>images/power_light.svg</file>
+    <file>images/power_neutral.svg</file>
+    <file>images/power_white.svg</file>
+    <file>images/rotor_off.svg</file>
+    <file>images/rotor_on.svg</file>
+    <file>images/sun_dark.svg</file>
+    <file>images/sun_light.svg</file>
+    <file>images/sun_neutral.svg</file>
+    <file>images/sun_white.svg</file>
+    <file>images/tv_off.svg</file>
+    <file>images/tv_on.svg</file>
+  </qresource>
+</RCC>
