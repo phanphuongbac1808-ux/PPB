@@ -7,7 +7,7 @@
     <x>0</x>
     <y>0</y>
     <width>1120</width>
-    <height>690</height>
+    <height>724</height>
    </rect>
   </property>
   <property name="minimumSize">
@@ -22,8 +22,12 @@
   <property name="styleSheet">
    <string>QWidget#centralwidget {background:#f4f5fb;} QLabel, QPushButton {font:14px "Segoe UI";}
 QFrame#header,QFrame#logPanel,QFrame#card_light,QFrame#card_fan,QFrame#card_ac,QFrame#card_tv {background:#ffffff; border-radius:16px;}
-QLabel#heading,QLabel#deviceTitle {font:bold 22px "Segoe UI";} QFrame#summary {background:#6045dc; border-radius:16px;} QFrame#summary QLabel {color:white;}
-QLabel#count {font:bold 38px "Segoe UI";}</string>
+QLabel#deviceTitle {font:bold 22px "Segoe UI";} QFrame#summary {background:#6045dc; border-radius:16px;} QFrame#summary QLabel {color:white;}
+QLabel#count {font:bold 38px "Segoe UI";}
+QLabel#school {font:bold 16px "Segoe UI";}
+QLabel#faculty,QLabel#subject {font:bold 13px "Segoe UI";}
+QLabel#schoolShort {font:bold 12px "Segoe UI";color:#222884;}
+QLabel#student, QLabel#heading {font:bold 17px "Segoe UI";}</string>
   </property>
   <widget class="QWidget" name="centralwidget">
    <layout class="QVBoxLayout" name="mainLayout" stretch="0,1,0">
@@ -47,16 +51,16 @@ QLabel#count {font:bold 38px "Segoe UI";}</string>
       <property name="minimumSize">
        <size>
         <width>0</width>
-        <height>80</height>
+        <height>98</height>
        </size>
       </property>
       <property name="maximumSize">
        <size>
         <width>16777215</width>
-        <height>80</height>
+        <height>98</height>
        </size>
       </property>
-      <layout class="QHBoxLayout" name="topRow">
+      <layout class="QHBoxLayout" name="topRow" stretch="0,3,0,2,0">
        <property name="spacing">
         <number>14</number>
        </property>
@@ -73,57 +77,74 @@ QLabel#count {font:bold 38px "Segoe UI";}</string>
         <number>0</number>
        </property>
        <item>
-        <widget class="QLabel" name="logo">
-         <property name="text">
-          <string />
+        <widget class="QFrame" name="badge">
+         <property name="maximumSize">
+          <size>
+           <width>74</width>
+           <height>82</height>
+          </size>
          </property>
          <property name="minimumSize">
           <size>
-           <width>42</width>
-           <height>42</height>
+           <width>74</width>
+           <height>82</height>
           </size>
          </property>
-         <property name="maximumSize">
-          <size>
-           <width>42</width>
-           <height>42</height>
-          </size>
-         </property>
-         <property name="pixmap">
-          <pixmap resource="resources.qrc">:/home/images/logo.svg</pixmap>
-         </property>
-         <property name="scaledContents">
-          <bool>true</bool>
-         </property>
-        </widget>
-       </item>
-       <item>
-        <widget class="QLabel" name="heading">
-         <property name="text">
-          <string>Nhà thông minh</string>
-         </property>
-        </widget>
-       </item>
-       <item>
-        <widget class="QLabel" name="simulation">
-         <property name="text">
-          <string>MÔ PHỎNG</string>
-         </property>
-         <property name="minimumSize">
-          <size>
-           <width>96</width>
-           <height>25</height>
-          </size>
-         </property>
-         <property name="maximumSize">
-          <size>
-           <width>96</width>
-           <height>25</height>
-          </size>
-         </property>
-         <property name="alignment">
-          <set>Qt::AlignCenter</set>
-         </property>
+         <layout class="QVBoxLayout" name="brandLayout">
+          <property name="spacing">
+           <number>0</number>
+          </property>
+          <property name="bottomMargin">
+           <number>4</number>
+          </property>
+          <property name="topMargin">
+           <number>4</number>
+          </property>
+          <property name="rightMargin">
+           <number>4</number>
+          </property>
+          <property name="leftMargin">
+           <number>4</number>
+          </property>
+          <item alignment="Qt::AlignHCenter">
+           <widget class="QLabel" name="schoolLogo">
+            <property name="maximumSize">
+             <size>
+              <width>56</width>
+              <height>56</height>
+             </size>
+            </property>
+            <property name="minimumSize">
+             <size>
+              <width>56</width>
+              <height>56</height>
+             </size>
+            </property>
+            <property name="scaledContents">
+             <bool>true</bool>
+            </property>
+            <property name="pixmap">
+             <pixmap resource="resources.qrc">:/home/images/hcmute.png</pixmap>
+            </property>
+            <property name="alignment">
+             <set>Qt::AlignCenter</set>
+            </property>
+            <property name="text">
+             <string />
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QLabel" name="schoolShort">
+            <property name="alignment">
+             <set>Qt::AlignCenter</set>
+            </property>
+            <property name="text">
+             <string>HCMUTE</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
         </widget>
        </item>
        <item>
@@ -140,95 +161,157 @@ QLabel#count {font:bold 38px "Segoe UI";}</string>
         </spacer>
        </item>
        <item>
-        <widget class="QLabel" name="clock">
-         <property name="text">
-          <string>00:00:00</string>
+        <layout class="QVBoxLayout" name="institution">
+         <property name="spacing">
+          <number>4</number>
          </property>
-        </widget>
+         <property name="bottomMargin">
+          <number>0</number>
+         </property>
+         <property name="topMargin">
+          <number>0</number>
+         </property>
+         <property name="rightMargin">
+          <number>0</number>
+         </property>
+         <property name="leftMargin">
+          <number>0</number>
+         </property>
+         <item>
+          <spacer name="institutionTop">
+           <property name="orientation">
+            <enum>Qt::Vertical</enum>
+           </property>
+           <property name="sizeHint" stdset="0">
+            <size>
+             <width>0</width>
+             <height>0</height>
+            </size>
+           </property>
+          </spacer>
+         </item>
+         <item>
+          <widget class="QLabel" name="school">
+           <property name="alignment">
+            <set>Qt::AlignCenter</set>
+           </property>
+           <property name="text">
+            <string>TRƯỜNG ĐẠI HỌC SƯ PHẠM KỸ THUẬT TP.HCM</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QLabel" name="faculty">
+           <property name="alignment">
+            <set>Qt::AlignCenter</set>
+           </property>
+           <property name="text">
+            <string>KHOA ĐIỆN – ĐIỆN TỬ</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QLabel" name="subject">
+           <property name="alignment">
+            <set>Qt::AlignCenter</set>
+           </property>
+           <property name="text">
+            <string>CƠ SỞ VÀ ỨNG DỤNG IoT   •   ITFA336064</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <spacer name="institutionBottom">
+           <property name="orientation">
+            <enum>Qt::Vertical</enum>
+           </property>
+           <property name="sizeHint" stdset="0">
+            <size>
+             <width>0</width>
+             <height>0</height>
+            </size>
+           </property>
+          </spacer>
+         </item>
+        </layout>
        </item>
        <item>
-        <widget class="QLabel" name="today">
-         <property name="text">
-          <string>01/01/2026</string>
+        <spacer name="space_school">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
          </property>
-        </widget>
-       </item>
-       <item>
-        <widget class="QFrame" name="theme">
-         <property name="minimumSize">
+         <property name="sizeHint" stdset="0">
           <size>
            <width>0</width>
-           <height>40</height>
+           <height>0</height>
           </size>
          </property>
-         <property name="maximumSize">
-          <size>
-           <width>16777215</width>
-           <height>40</height>
-          </size>
+        </spacer>
+       </item>
+       <item>
+        <layout class="QVBoxLayout" name="identity">
+         <property name="spacing">
+          <number>4</number>
          </property>
-         <layout class="QHBoxLayout" name="modes">
-          <property name="spacing">
-           <number>2</number>
-          </property>
-          <property name="leftMargin">
-           <number>4</number>
-          </property>
-          <property name="topMargin">
-           <number>4</number>
-          </property>
-          <property name="rightMargin">
-           <number>4</number>
-          </property>
-          <property name="bottomMargin">
-           <number>4</number>
-          </property>
-          <item>
-           <widget class="QPushButton" name="btn_light">
-            <property name="minimumSize">
-             <size>
-              <width>78</width>
-              <height>32</height>
-             </size>
-            </property>
-            <property name="maximumSize">
-             <size>
-              <width>16777215</width>
-              <height>32</height>
-             </size>
-            </property>
-            <property name="text">
-             <string> Sáng</string>
-            </property>
-            <property name="checkable">
-             <bool>true</bool>
-            </property>
-           </widget>
-          </item>
-          <item>
-           <widget class="QPushButton" name="btn_dark">
-            <property name="minimumSize">
-             <size>
-              <width>68</width>
-              <height>32</height>
-             </size>
-            </property>
-            <property name="maximumSize">
-             <size>
-              <width>16777215</width>
-              <height>32</height>
-             </size>
-            </property>
-            <property name="text">
-             <string> Tối</string>
-            </property>
-            <property name="checkable">
-             <bool>true</bool>
-            </property>
-           </widget>
-          </item>
-         </layout>
-        </widget>
+         <property name="bottomMargin">
+          <number>0</number>
+         </property>
+         <property name="topMargin">
+          <number>0</number>
+         </property>
+         <property name="rightMargin">
+          <number>0</number>
+         </property>
+         <property name="leftMargin">
+          <number>0</number>
+         </property>
+         <item>
+          <spacer name="identityTop">
+           <property name="orientation">
+            <enum>Qt::Vertical</enum>
+           </property>
+           <property name="sizeHint" stdset="0">
+            <size>
+             <width>0</width>
+             <height>0</height>
+            </size>
+           </property>
+          </spacer>
+         </item>
+         <item>
+          <widget class="QLabel" name="student">
+           <property name="alignment">
+            <set>Qt::AlignRight|Qt::AlignVCenter</set>
+           </property>
+           <property name="text">
+            <string>Phan Phương Bắc</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QLabel" name="studentId">
+           <property name="alignment">
+            <set>Qt::AlignRight|Qt::AlignVCenter</set>
+           </property>
+           <property name="text">
+            <string>MSSV 23161229</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <spacer name="identityBottom">
+           <property name="orientation">
+            <enum>Qt::Vertical</enum>
+           </property>
+           <property name="sizeHint" stdset="0">
+            <size>
+             <width>0</width>
+             <height>0</height>
+            </size>
+           </property>
+          </spacer>
+         </item>
+        </layout>
        </item>
       </layout>
      </widget>
@@ -1558,30 +1641,65 @@ QLabel#count {font:bold 38px "Segoe UI";}</string>
        <number>31</number>
       </property>
       <property name="topMargin">
-       <number>0</number>
+       <number>8</number>
       </property>
       <property name="rightMargin">
        <number>31</number>
       </property>
       <property name="bottomMargin">
-       <number>0</number>
+       <number>8</number>
       </property>
       <item>
-       <widget class="QLabel" name="subject">
+       <widget class="QLabel" name="logo">
+        <property name="text">
+         <string />
+        </property>
         <property name="minimumSize">
          <size>
-          <width>0</width>
-          <height>52</height>
+          <width>30</width>
+          <height>30</height>
          </size>
         </property>
         <property name="maximumSize">
          <size>
-          <width>16777215</width>
-          <height>52</height>
+          <width>30</width>
+          <height>30</height>
          </size>
         </property>
+        <property name="pixmap">
+         <pixmap resource="resources.qrc">:/home/images/logo.svg</pixmap>
+        </property>
+        <property name="scaledContents">
+         <bool>true</bool>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="heading">
         <property name="text">
-         <string>Cơ sở và ứng dụng IoT</string>
+         <string>Nhà thông minh</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="simulation">
+        <property name="text">
+         <string>MÔ PHỎNG</string>
+        </property>
+        <property name="minimumSize">
+         <size>
+          <width>96</width>
+          <height>25</height>
+         </size>
+        </property>
+        <property name="maximumSize">
+         <size>
+          <width>96</width>
+          <height>25</height>
+         </size>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
         </property>
        </widget>
       </item>
@@ -1599,10 +1717,94 @@ QLabel#count {font:bold 38px "Segoe UI";}</string>
        </spacer>
       </item>
       <item>
-       <widget class="QLabel" name="student">
+       <widget class="QLabel" name="clock">
         <property name="text">
-         <string>Phan Phương Bắc   •   MSSV 23161229</string>
+         <string>00:00:00</string>
         </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="today">
+        <property name="text">
+         <string>01/01/2026</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QFrame" name="theme">
+        <property name="minimumSize">
+         <size>
+          <width>0</width>
+          <height>40</height>
+         </size>
+        </property>
+        <property name="maximumSize">
+         <size>
+          <width>16777215</width>
+          <height>40</height>
+         </size>
+        </property>
+        <layout class="QHBoxLayout" name="modes">
+         <property name="spacing">
+          <number>2</number>
+         </property>
+         <property name="leftMargin">
+          <number>4</number>
+         </property>
+         <property name="topMargin">
+          <number>4</number>
+         </property>
+         <property name="rightMargin">
+          <number>4</number>
+         </property>
+         <property name="bottomMargin">
+          <number>4</number>
+         </property>
+         <item>
+          <widget class="QPushButton" name="btn_light">
+           <property name="minimumSize">
+            <size>
+             <width>78</width>
+             <height>32</height>
+            </size>
+           </property>
+           <property name="maximumSize">
+            <size>
+             <width>16777215</width>
+             <height>32</height>
+            </size>
+           </property>
+           <property name="text">
+            <string> Sáng</string>
+           </property>
+           <property name="checkable">
+            <bool>true</bool>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="btn_dark">
+           <property name="minimumSize">
+            <size>
+             <width>68</width>
+             <height>32</height>
+            </size>
+           </property>
+           <property name="maximumSize">
+            <size>
+             <width>16777215</width>
+             <height>32</height>
+            </size>
+           </property>
+           <property name="text">
+            <string> Tối</string>
+           </property>
+           <property name="checkable">
+            <bool>true</bool>
+           </property>
+          </widget>
+         </item>
+        </layout>
        </widget>
       </item>
      </layout>

@@ -19,7 +19,7 @@ def stylesheet(c):
     QWidget#centralwidget {background:@bg;}
     QFrame#header {background:@card; border-bottom:1px solid @line;}
     QLabel, QPushButton {background:transparent; color:@ink; font:14px "Segoe UI";}
-    QLabel#heading {font:bold 23px "Segoe UI"; letter-spacing:0.2px;}
+    QLabel#heading {font:bold 17px "Segoe UI";}
     QLabel#deviceTitle {font:bold 23px "Segoe UI";}
     QLabel#clock {font:bold 17px "Segoe UI"; color:@ink;}
     QLabel#today {color:@sub; padding-right:9px;}
@@ -83,7 +83,13 @@ def stylesheet(c):
     QScrollBar::handle:vertical {background:@pressed; min-height:18px; border-radius:2px;}
     QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {height:0;}
     QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {background:transparent;}
-    QLabel#student, QLabel#subject {font:13px "Segoe UI"; color:@sub;}
+    QFrame#badge {background:white; border-radius:13px;}
+    QLabel#schoolShort {font:bold 12px "Segoe UI"; color:#252a85;}
+    QLabel#school {font:bold 17px "Segoe UI"; color:@ink;}
+    QLabel#faculty {font:bold 13px "Segoe UI"; color:@sub;}
+    QLabel#subject {font:bold 13px "Segoe UI"; color:@accent;}
+    QLabel#student {font:bold 17px "Segoe UI";}
+    QLabel#studentId {font:14px "Segoe UI"; color:@sub;}
     """
     for name, value in c.items():
         css = css.replace("@" + name, value)

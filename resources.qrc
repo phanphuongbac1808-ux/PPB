@@ -28,5 +28,6 @@
     <file>images/sun_white.svg</file>
     <file>images/tv_off.svg</file>
     <file>images/tv_on.svg</file>
+    <file>images/hcmute.png</file>
   </qresource>
 </RCC>

@@ -3,6 +3,8 @@
 **Phan Phương Bắc · MSSV 23161229**  
 Cơ sở và ứng dụng IoT
 
+Trường Đại học Sư phạm Kỹ thuật TP.HCM · Khoa Điện – Điện tử · ITFA336064
+
 ## Chức năng
 
 Ứng dụng Python và PyQt5 mô phỏng bật, tắt đèn chiếu sáng, quạt điện, máy điều hòa và tivi. Từng thiết bị có một cặp nút ON và OFF, hình minh họa và dòng trạng thái. Hai nút điều khiển chung cho phép bật hoặc tắt đồng loạt. Giao diện hiển thị số thiết bị đang hoạt động và thời gian trên máy tính.
@@ -32,7 +34,7 @@ Nếu đã có PyQt5 trong môi trường đang dùng, có thể chạy trực t
 | Tệp | Nội dung |
 | --- | --- |
 | `smarthome.ui` | Bố cục có thể mở bằng Qt Designer |
-| `images/` và `resources.qrc` | Hình SVG và danh mục tài nguyên |
+| `images/` và `resources.qrc` | 28 ảnh SVG và một logo HCMUTE dạng PNG trong danh mục tài nguyên |
 | `ui_smarthome.py`, `resources_rc.py` | Mã do công cụ Qt tạo |
 | `main.py` | Tín hiệu, điều khiển, đồng hồ và nhật ký |
 | `theme.py`, `graphics.py` | Màu sắc, hình thiết bị, chuyển động quạt và vòng phần trăm |
@@ -46,6 +48,8 @@ Nếu thay đổi tài nguyên hoặc bố cục, thực hiện trong PowerShell
 .\.venv\Scripts\pyuic5.exe smarthome.ui -o ui_smarthome.py
 .\.venv\Scripts\python.exe main.py
 ```
+
+Phần đầu cửa sổ nằm trong `smarthome.ui`. Nhãn `schoolLogo` dùng `:/home/images/hcmute.png` lấy từ biểu trưng trong mẫu poster của môn học. Các nhãn `school`, `faculty`, `subject`, `student` và `studentId` hiển thị thông tin trường, khoa, môn, họ tên và MSSV. Đồng hồ và nút đổi giao diện nằm phía dưới.
 
 ## Kiểm tra
 

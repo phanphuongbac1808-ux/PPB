@@ -270,18 +270,19 @@ class SmartHome(QMainWindow):
             return
         u = self.ui
         self.setMinimumSize(920, 530)
-        u.header.setFixedHeight(60)
-        u.subject.setFixedHeight(38)
+        u.header.setFixedHeight(78)
+        u.badge.setFixedSize(66, 70)
+        u.schoolLogo.setFixedSize(46, 46)
         u.content.setContentsMargins(14, 12, 14, 0)
         u.topRow.setContentsMargins(14, 0, 14, 0)
-        u.footer.setContentsMargins(15, 0, 15, 0)
+        u.footer.setContentsMargins(15, 3, 15, 3)
         u.summary.setFixedHeight(126)
         u.ring.setFixedSize(80, 80)
         for _, picture, *_ in self.devices.values():
             picture.setFixedSize(94, 94)
         for box in (u.box_light, u.box_fan, u.box_ac, u.box_tv):
             box.setContentsMargins(14, 7, 14, 12)
-        self.resize(min(1120, size.width() - 24), min(690, size.height() - 50))
+        self.resize(min(1120, size.width() - 24), min(724, size.height() - 50))
 
 
 if __name__ == "__main__":

@@ -29,7 +29,9 @@ def test_home():
     w.show()
     app.processEvents()
     u = w.ui
-    assert "Phan Phương Bắc" in u.student.text() and "23161229" in u.student.text()
+    assert u.student.text() == "Phan Phương Bắc" and u.studentId.text() == "MSSV 23161229"
+    assert u.schoolShort.text() == "HCMUTE" and not u.schoolLogo.pixmap().isNull()
+    assert "ITFA336064" in u.subject.text() and "ĐIỆN" in u.faculty.text()
     assert not any(w.states.values()) and not w.events
     assert u.empty.isVisible() and not u.clear_log.isEnabled()
     assert list(w.devices) == ["light", "fan", "ac", "tv"]
